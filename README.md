@@ -416,6 +416,15 @@ financials_ttm.parquet        # TTM financial fields
 pipeline_summary.json         # run metadata
 ```
 
+## Daily Volatility Research
+
+An offline research extension reuses the WRDS price/fundamental factor builders
+to predict future 5- or 20-session volatility expansion at each daily close.
+It compares persistence, price-only Ridge, and price-plus-fundamental Ridge,
+with training-only preprocessing, purged walk-forward evaluation and historical
+analogs. This is not an options backtest or a broker execution path.
+See [experiment settings, timing, limitations and execution](docs/volatility_research.md).
+
 ## Tests
 
 ```bash
